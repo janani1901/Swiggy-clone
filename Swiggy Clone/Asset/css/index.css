@@ -1,0 +1,245 @@
+*{
+    margin :0;
+    padding :0;
+    font-family:'Mulish','sans-serif';
+}
+.navbar{
+    display: flex;
+    height:80px;
+    background-color: white;
+}
+.logo{
+    width:48px;
+    height:48px;
+}
+.nav-address{
+    font-weight: 900;
+    font-size: 12pt;
+    text-decoration: underline;
+
+}
+.left
+{
+    display: flex;
+    align-items:center;
+    width:20%;
+    justify-content:space-evenly;
+}
+.right{
+    width: 80% ;
+    display: flex;
+    justify-content: flex-end;
+    
+}
+.right ul{
+    display:flex;
+    text-decoration: none;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-evenly;
+    color: #3d4152;
+    font-size: 16px;
+    font-weight: 700;
+    position: relative;
+    cursor:pointer ;
+    gap: 20px;
+    padding: 30px;
+}
+.hero-section{
+    width: 80%;
+}
+.hero-text{
+    text-align: start;
+}
+.category{
+    display: flex;
+}
+.category img{
+width: 140px;
+height:184px;
+}
+.hr-line
+{
+    opacity: 0.2;
+}
+
+.top-restaurant
+{
+  width: 85%;
+}
+.title
+{
+    font-size: 21px;
+    text-align: start;
+}
+.restaurant-header
+{
+    width: 273px;
+    height: 182px;
+    background:url("../img/subway.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 9%;
+    display: flex;
+    align-items: flex-end;
+    text-align: center;
+    justify-content: center;
+}
+.top-restaurant-title{
+color: white;
+font-size: 20px;
+font-weight: 800;
+text-transform: uppercase;
+text-shadow: 1px 1px 2px rgb(0, 0,0,0.5);
+font-family: 'Mulish';
+
+}
+.restaurant-name{
+font-size: 18px;
+font-weight: 700;
+text-align: left;
+padding-left: 20px;
+}
+.restaurant{
+width: 282px;
+
+}
+.restaurant-rating{
+    font-size:16px ;
+    font-weight: 600;
+    text-align: left;
+    padding-left: 20px;
+
+}
+.restaurant-desc,.restaurant-location{
+    font-size: 16px;
+    color:rgba(2,6,12,0.6) ;
+    text-align: left;
+    padding-left: 20px;
+}
+.left{
+    display:flex ;
+    justify-content: space-evenly;
+    padding-left: 20px;
+}
+.kfc{
+    background: url("../img/kfc.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.burgers{
+    background: url("../img/burgers.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.parotta{
+    background: url("../img/parotta.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: black;
+}
+.biriyani{
+    background: url("../img/biriyani.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: black;
+}
+.Mc{
+    background: url("../img/Mc.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.pizza{
+    background: url("../img/pizza.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.shawerma{
+    background: url("../img/shawerma.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.filter-list{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-evenly;
+
+}
+.filter-list li{
+    border: 1px solid black ;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    height: 25px;
+    text-align: center;
+    justify-content: center;
+}
+
+.list{
+    display: flex;
+    justify-content: center;
+    
+    
+}
+.footer{
+   
+    margin: 0px 124px;
+}
+.row1{
+    display: flex;
+}
+.row1 img{
+
+width: 133px; ;
+height:40px ;
+aling-line:center;
+justify-content: center;
+}
+.row1 {
+    font-size: small;
+    color:grey;
+    padding: 0px 186px 28px;
+
+}
+
+.lol{
+    width: 158.64px;
+    height: 48px;
+
+}
+
+
+.copy{
+    font-size: 16px;
+    color: gray;
+}
+.row2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+
+}
+.flist{
+    list-style: none;
+    padding: 0;
+    text-align: start;
+    font-size: 16px;
+    color: #606369;
+    
+
+}
+.li{
+    row-gap: 10px;
+    padding: aut5px;
+}
